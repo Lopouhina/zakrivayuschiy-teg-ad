@@ -26,3 +26,7 @@ HTML5, CSS3, JavaScript, SVG, Flexbox, Grid.
 ## Репозиторий
 
 https://github.com/Lopouhina/zakrivayuschiy-teg-ad
+
+## Опубликованный сайт
+
+https://lopouhina.github.io/zakrivayuschiy-teg-ad/
